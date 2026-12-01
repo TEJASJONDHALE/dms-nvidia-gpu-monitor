@@ -5,6 +5,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -207,7 +208,7 @@ done
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "shadow"
                 color: Theme.surfaceText
                 anchors.verticalCenter: parent.verticalCenter
@@ -225,7 +226,7 @@ done
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "shadow"
                 color: Theme.surfaceText
                 anchors.horizontalCenter: parent.horizontalCenter
